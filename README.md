@@ -17,7 +17,7 @@ Most of my production work at WEST is in private, employer-owned code. The publi
 
 | Project | What it does | Highlight |
 |---|---|---|
-| ETF Portfolio Assistant | FinGPT fine-tuned with LoRA plus a RAG pipeline for ETF recommendations | 500 ETFs, 10-minute price monitoring on TimescaleDB (code private, case study on my portfolio) |
+| CogniSwing: ETF Portfolio Assistant | FinGPT fine-tuned with LoRA plus a RAG pipeline for ETF recommendations | 500 ETFs, 10-minute price monitoring on TimescaleDB (code private, case study on my portfolio) |
 | Smart Buildings HVAC Control | Control policies for energy, comfort, and carbon in simulated buildings | Kaggle NeurIPS 2026 Smart Buildings competition - pinned below |
 | Store Sales Forecasting | ARIMA, XGBoost, and Random Forest ensemble for retail sales | Shipped with MLflow to Azure Kubernetes Service - Kaggle, 128th |
 | Smart Queue Management | CNN human detection plus DNN queue prediction with OpenCV | Published in JETIR, Vol. 7, Issue 5, 2020 |

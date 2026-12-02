@@ -6,8 +6,8 @@
 MS in Applied AI (Stevens Institute of Technology, GPA 3.9) - 3.5 years building and shipping ML - Open to Data Scientist / ML Engineer roles (Seattle / US remote)
 
 ## What I have built
-- Productionized 10+ multimodal models (vision, audio, text) on Azure ML and AWS SageMaker at Western EcoSystems Technology
-- Cut field-survey cost 60% with real-time carcass detection on infrared drone imagery; shrank the model 35% (3.4 MB to 2.2 MB) with int8 quantization, pruning, and distillation for an ARM Ethos-U55 edge device
+- Productionized multimodal models (vision, audio, text) on Azure ML at Western EcoSystems Technology
+- Optimized field-survey cost with real-time carcass detection on drone imagery; shrank the model 35% with quantization, pruning, and distillation for an edge device
 - Built a Llama2 RAG pipeline (LangChain, Pinecone) that eliminated 400+ hours of manual RFP analysis; cut manual annotation effort 45% with CLIP-based pre-labeling
 - At Stevens, analyzed 1M+ social media posts for suicide-risk prediction (F2: 0.833 at 30 days, 0.843 best overall)
 
@@ -31,9 +31,6 @@ Most of my production work at WEST is in private, employer-owned code. The publi
 - LLM/RAG: LangChain, Llama, CLIP, vector embeddings, Pinecone
 - MLOps: AWS SageMaker, Azure ML, Docker, Kubernetes, MLflow
 - Edge AI: ExecuTorch, TensorRT, int8 quantization
-
-## Currently
-Building an LLM-driven ETF portfolio assistant and competing in the Kaggle NeurIPS 2026 Smart Buildings competition - open to Data Scientist / ML Engineer roles.
 
 ## Side quests
 When I am not shipping models, I am usually outside - or sketching it afterwards.
